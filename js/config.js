@@ -7,9 +7,9 @@ window.EYES_CONFIG = {
 
   // Contenido de respaldo: se usa si no hay planilla o si Google no responde.
   whatsapp: '+54 9 261 596-8886',
-  mensaje: 'Hola Eyes Trading, quiero hacer una consulta sobre comercio exterior.',
-  videos: [
-    { titulo: 'Recicladora EcoEyes', url: 'https://youtu.be/qoMabCCnD3c' },
-    { titulo: 'Conocé Eyes Trading', url: 'https://youtu.be/7gsy3jFCGmM' }
-  ]
+  mensaje: 'Hola Eyes Trading, quiero hacer una consulta.',
+  // Video de la portada
+  videos: [{ titulo: 'Rinieri trabaja en Mendoza', url: 'https://youtu.be/FlIkCXyCftc' }],
+  // Modelos que se muestran en la portada
+  destacadas: ['Bio-Dynamic', 'TRU', 'CPL Vision-1 Plus', 'CRF']
 };
