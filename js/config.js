@@ -3,7 +3,7 @@
    La planilla tiene que estar compartida como "Cualquier persona con el enlace: Lector".
    Si queda vacío, la página muestra el contenido de respaldo y funciona igual. */
 window.EYES_CONFIG = {
-  planilla: '',
+  planilla: 'https://docs.google.com/spreadsheets/d/1S9cGiBUvUoa6nEqDzewetrzafdmosCxK/edit',
 
   // Contenido de respaldo: se usa si no hay planilla o si Google no responde.
   whatsapp: '+54 9 261 596-8886',
